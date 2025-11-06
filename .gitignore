@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Databases and CSVs
+jobs.db
+indeed_jobs.csv
+
+# Environment files
+.env
